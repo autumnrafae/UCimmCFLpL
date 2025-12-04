@@ -1,0 +1,29 @@
+```python
+import random
+
+options = ["Yes", "No", "Maybe", "Ask again later"]
+
+print(random.choice(options))
+
+number = random.randint(1, 10)
+print("Random number:", number)
+
+colors = ["red", "blue", "green", "yellow"]
+random.shuffle(colors)
+print("Shuffled colors:", colors)
+
+dice_roll = random.randint(1, 6)
+print("Dice roll result:", dice_roll)
+
+coin_flip = random.choice(["Heads", "Tails"])
+print("Coin flip result:", coin_flip)
+
+random_float = random.uniform(1.0, 10.0)
+print("Random float:", random_float)
+
+numbers = random.sample(range(1, 100), 5)
+print("Random sample of numbers:", numbers)
+
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=10))
+print("Random string:", random_string)
+```
